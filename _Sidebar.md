@@ -5,6 +5,7 @@
 **03.Java 多线程**
 
 **04.Java 虚拟机**
+- [GC 的三种收集方法：标记清除、标记整理、复制算法的原理与特点?](https://github.com/selfassu/java-all/wiki/GC-%E7%9A%84%E4%B8%89%E7%A7%8D%E6%94%B6%E9%9B%86%E6%96%B9%E6%B3%95%EF%BC%9A%E6%A0%87%E8%AE%B0%E6%B8%85%E9%99%A4%E3%80%81%E6%A0%87%E8%AE%B0%E6%95%B4%E7%90%86%E3%80%81%E5%A4%8D%E5%88%B6%E7%AE%97%E6%B3%95%E7%9A%84%E5%8E%9F%E7%90%86%E4%B8%8E%E7%89%B9%E7%82%B9%EF%BC%9F)
 
 **05.计算机网络**
 
@@ -15,4 +16,4 @@
 **08.Web 框架**
 
 **09.面试题**
-- [准备使用 HashMap 存储 1w 条数据，构造方法传入 1w 会触发扩容吗？传入 1k 呢?](https://github.com/selfassu/java-all/wiki/HashMap-%E9%9D%A2%E8%AF%95%E9%A2%98%EF%BC%9A%22%E5%87%86%E5%A4%87%E7%94%A8-HashMap-%E5%AD%98%E5%82%A8-1w-%E6%9D%A1%E6%95%B0%E6%8D%AE%EF%BC%8C%E6%9E%84%E9%80%A0%E6%96%B9%E6%B3%95%E4%BC%A0%E5%85%A5-1w-%E8%BF%9B%E5%8E%BB%E4%BC%9A%E8%A7%A6%E5%8F%91%E6%89%A9%E5%AE%B9%E5%90%97%EF%BC%9F%22)
+- [准备使用 HashMap 存储 1w 条数据，构造方法传入 1w 会触发扩容吗? 传入 1k 呢?](https://github.com/selfassu/java-all/wiki/HashMap-%E9%9D%A2%E8%AF%95%E9%A2%98%EF%BC%9A%22%E5%87%86%E5%A4%87%E7%94%A8-HashMap-%E5%AD%98%E5%82%A8-1w-%E6%9D%A1%E6%95%B0%E6%8D%AE%EF%BC%8C%E6%9E%84%E9%80%A0%E6%96%B9%E6%B3%95%E4%BC%A0%E5%85%A5-1w-%E8%BF%9B%E5%8E%BB%E4%BC%9A%E8%A7%A6%E5%8F%91%E6%89%A9%E5%AE%B9%E5%90%97%EF%BC%9F%22)
