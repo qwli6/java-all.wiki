@@ -1,5 +1,6 @@
 **01.Java 基础**
 - [Object 类下的几个方法](https://github.com/selfassu/java-all/wiki/Object%E7%B1%BB%E4%B8%8B%E9%9D%A2%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E6%B3%95)
+- [面向对象的特征]()
 
 **02.集合源码解析**
 
