@@ -16,15 +16,15 @@ Object
 	- registerNatives()
 	- getClass()
 	- hashCode()
-	-	equals()
-	-	clone()
-	-	toString()
+	- equals()
+	- clone()
+	- toString()
 	- notify()
 	- notifyAll()
-	-	wait()
+	- wait()
  	- wait(long)
 	- wait(long, int)
-	-	finalize()
+	- finalize()
 ```
 
 
