@@ -52,3 +52,9 @@ Java HotSpot(TM) 64-Bit Server VM warning: Option UseConcMarkSweepGC was depreca
 ```
 
 在 G1 收集器之前，所有的其他收集器，包括 CMS 在内，垃圾收集的目标范围要么是整个新生代（Minor GC），要么就是整个老年代（Major GC），再要么就是整个 Java 堆（Full GC），而 G1 跳出了这个禁锢，可以面向堆内存任何部分来组成回收集来进行回收，衡量标准不再是它属于哪一个分代，而是哪块内存中存放的垃圾数量最多，回收收益最大，这就是 G1 收集器的 Mixed GC 模式。
+
+G1 不再坚持固定大小以及固定数量的分代区域划分，而是把连续的 Java 堆划分成多个大小相等的独立区域（Region），每个区域（Region）都可以根据需要扮演 Eden 空间，Survivor 空间或者老年代空间。收集器能够对扮演不同角色的 Region 采用不同的策略去处理。
+
+Region 中还有一类特殊的 Humongous 区域，专门用来存储大对象。
+> G1 认为只要超过了一个 Region 容量的一半即可判定为大对象。每个 Region 的取值大小可以通过参数 `-XX: G1HeapRegionSize` 设置，取值为 1M~32M，必须为 2<sup>n</sup> 
+> 如果超过了 Region 的大小，这类对象会被存在连续的 N 个 Region Humongous 中。
